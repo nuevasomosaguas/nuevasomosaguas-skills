@@ -30,7 +30,7 @@ La abre el responsable de forma explícita. Lista las propuestas con la orden de
 | 3 | Edición | Es la más reciente de la versión que se recomienda, y `origdate` guarda la original si difiere. |
 | 4 | Cuelga | Ninguna otra obra del núcleo deja un motivo más concreto. |
 | 5 | Papel | Cumple la definición de `CLAUDE.md`: *fuente original* solo si la idea nació ahí, *contraste* solo frente a la obra o su rama. |
-| 6 | Motivo | Una frase en castellano que nombra la relación concreta, no repite el papel y es texto plano. |
+| 6 | Motivo | Una o dos frases cortas en castellano que nombran la relación concreta, no repiten el papel y son texto plano. |
 | 7 | Aporte | Añade un mecanismo, un aparato, un caso o un contraste que ni la obra del núcleo ni sus hermanas curadas dan ya. Describir sin mecanismo no basta. |
 | 8 | Nivel y descriptor | El nivel es coherente con las hermanas, y el descriptor reutiliza uno existente si encaja. |
 

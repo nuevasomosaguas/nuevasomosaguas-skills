@@ -1,6 +1,6 @@
 # Nueva Somosaguas
 
-La carpeta raíz agrupa los quince repositorios de la Nueva Somosaguas. No es un repositorio Git; cada subcarpeta lo es. El archivo canónico vive en `nuevasomosaguas-skills/AGENTS.md` y se enlaza desde la raíz como `AGENTS.md` y `CLAUDE.md`.
+La carpeta raíz agrupa los dieciséis repositorios de la Nueva Somosaguas. No es un repositorio Git; cada subcarpeta lo es. El archivo canónico vive en `nuevasomosaguas-skills/AGENTS.md` y se enlaza desde la raíz como `AGENTS.md` y `CLAUDE.md`.
 
 ## Repositorios
 
@@ -12,7 +12,7 @@ La carpeta raíz agrupa los quince repositorios de la Nueva Somosaguas. No es un
 | `bootcamp-soluciones` | **Privado.** Soluciones de referencia del bootcamp y `./comprobar.sh ../bootcamp`. Prohibido filtrar su contenido a repositorios públicos. |
 | `entorno` | Imagen Debian 13 (Codespaces, devcontainer e ISO en vivo en `distribucion/`), dependencias congeladas y `./verificar_entorno.sh`. |
 | `corpus-rag-biblioteca` | Consulta local de la biblioteca viva con Ollama, `sqlite-vec` y `sympy` (`inventariar.py`, `rag.py`, `comprobar.py`, `test_rag.py`). |
-| `nuevasomosaguas-skills` | Este archivo y las guías de tareas (`skills/alta-biblioteca/SKILL.md`, `skills/nuevo-laboratorio/SKILL.md`). |
+| `nuevasomosaguas-skills` | Este archivo, la guía de estilo independiente (`ESTILO.md`) y las guías de tareas (`skills/alta-biblioteca/SKILL.md`, `skills/nuevo-laboratorio/SKILL.md`). |
 | `somosaguas-quarto-theme` | Extensión de Quarto (HTML y Typst) con la tipografía y estilos de la facultad. |
 | `somosaguas-typst-template` | Paquete de Typst con EB Garamond, notas al margen y diseño de Nueva Somosaguas. |
 | `somosaguas-hugo-theme` | Tema de Hugo para webs personales y el bootcamp. |
@@ -21,14 +21,18 @@ La carpeta raíz agrupa los quince repositorios de la Nueva Somosaguas. No es un
 | `somosaguas-vscode` | Extensión de VS Code para citar con `@` desde todas las bibliotecas y usar fragmentos de Typst. |
 | `fdrmania` | Micrositio satírico en HTML 3.2 sobre control de tasa de falsos descubrimientos. |
 | `ns-for-ie` | Micrositio estático con cinco preguntas de acceso inverso. |
+| `ns-substack` | Artículos en bruto (entre 500 y 1.500 palabras), bibliografía y código reproducible para el Substack (`nuevasomosaguas.substack.com`), en `articulos/NN-slug/`, con `_plantilla/articulo.md`. |
 
 ### Fuentes de verdad y guías detalladas
 
 - **Biblioteca:** `website/biblioteca.bib` manda sobre todo el catálogo. El núcleo tiene tope de 150 obras (con campo `estrato`) y es la única capa con ancla propia (`biblioteca.html#<clave>`). Una obra del área secundaria (`propuesta` o `curada`) enlaza a la ficha de la obra del núcleo de la que cuelga.
 - **Dependencias del entorno:** `entorno/.devcontainer/Dockerfile` (con `ARG SNAPSHOT` para CRAN), `entorno/.devcontainer/julia/Manifest.toml` y `entorno/.devcontainer/python/uv.lock` congelan las versiones del semestre. Ningún proyecto instala paquetes flotantes.
+- **Substack (`ns-substack`):** entregas breves de entre 500 y 1.500 palabras (lectura de cinco minutos, en `nuevasomosaguas.substack.com`). Cada entrega explica una sola cosa: un mecanismo social, qué falla en una cifra del telediario, un libro de la biblioteca frente a su mejor crítica, qué pasa al mover un parámetro en una simulación u otra cuestión de ciencias sociales. Todo escrito va documentado con bibliografía y, cuando haya datos o simulación, con código reproducible. Cada entrega publicada vive en `articulos/NN-slug/` con `<slug>.md`, `codigo/`, `imagenes/` y, si procede, `datos/`; `borradores/` y `.obsidian/` quedan fuera de Git.
 - **Procedimientos específicos:** no dupliques ni improvises los pasos de tareas regladas. Lee antes `website/CLAUDE.md` (biblioteca, revisión y rutas), `nuevasomosaguas-skills/skills/alta-biblioteca/SKILL.md`, `nuevasomosaguas-skills/skills/nuevo-laboratorio/SKILL.md`, `laboratorios-y-simulaciones/_plantilla/` y `laboratorios-y-simulaciones/.github/pull_request_template.md`.
 
 ## Voz y estilo editorial
+
+Estas reglas integran y amplían `nuevasomosaguas-skills/ESTILO.md`; si cambian, actualiza ambos archivos.
 
 ### Muestras de referencia
 
@@ -96,4 +100,4 @@ Quarto no está en el `PATH` por omisión de esta máquina. Antepón `PATH=/usr/
 - **Un repo por subcarpeta.** Lanza los comandos de Git dentro de la carpeta afectada o con `git -C <repo>`.
 - **Ni `git commit` ni `git push` sin permiso.** Deja los cambios listos en el árbol de trabajo para que el responsable revise el `git diff` y confirme cuando corresponda.
 - **Mensajes de commit (cuando se pidan).** En castellano, concretos y sin firma de IA ni líneas `Co-Authored-By`.
-- **Fronteras privadas.** Nunca copies, cites ni expongas archivos de `bootcamp-soluciones` en repositorios públicos ni en material para estudiantes. En `corpus-rag-biblioteca`, los libros, el inventario, los índices y la Trituradora quedan siempre fuera de Git.
+- **Fronteras privadas.** Nunca copies, cites ni expongas archivos de `bootcamp-soluciones` en repositorios públicos ni en material para estudiantes. En `corpus-rag-biblioteca`, los libros, el inventario, los índices y la Trituradora quedan siempre fuera de Git. En `ns-substack`, `borradores/` y `.obsidian/` quedan siempre fuera de Git.

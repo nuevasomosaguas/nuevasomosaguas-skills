@@ -24,7 +24,7 @@ Una carpeta `skills/nombre/` con su `SKILL.md`, y una fila en la tabla de arriba
 
 ## Reglas globales
 
-[`AGENTS.md`](AGENTS.md) reúne el mapa de repositorios, la guía de estilo, los criterios de rigor y las órdenes de comprobación para todo el proyecto. En la carpeta raíz que agrupa los repositorios, enlázalo para que cualquier agente lo cargue al abrirla:
+[`AGENTS.md`](AGENTS.md) reúne el mapa de repositorios, la guía de estilo, los criterios de rigor y las órdenes de comprobación para todo el proyecto. [`ESTILO.md`](ESTILO.md) recoge aparte las muestras de voz y las reglas de redacción para lectura rápida. En la carpeta raíz que agrupa los repositorios, enlaza `AGENTS.md` para que cualquier agente lo cargue al abrirla:
 
 ```sh
 ln -s nuevasomosaguas-skills/AGENTS.md AGENTS.md
