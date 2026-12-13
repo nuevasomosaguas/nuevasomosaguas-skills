@@ -22,12 +22,29 @@ Un laboratorio es una carpeta `problemas/NN-nombre-corto/` del repositorio [labo
    - «Qué está pasando»: las cifras del paso 3, el mecanismo, dónde más aparece y las referencias completas.
    - `lectura`: enlaza a `https://nuevasomosaguas.github.io/biblioteca.html#clave` solo obras del núcleo de la biblioteca, las que tienen `estrato` en `website/biblioteca.bib`. Una obra del área secundaria enlaza a la clave de su campo `cuelga`, y una que no está en la biblioteca va sin enlace. Las altas en la biblioteca siguen su propio procedimiento, en `website/CLAUDE.md`.
    - `categories`: de la lista de la plantilla. `semana`, solo si el problema encaja de verdad con esa semana del bootcamp.
+   - `nivel`, `dificultad` y `duracion`: se fijan con la rúbrica de abajo, nunca a ojo.
 
 5. **La comprobación.** Comprueba las funciones del alumno con casos propios, a través de `.envir_result`, para que el mensaje diga qué falla sin dar la solución. En `pruebas.R` van `falla(inicio)`, un `falla()` por cada error típico que se te ocurra y al menos un `pasa()` con una variante válida. Hecho cuando `Rscript probar.R problemas/NN-nombre-corto` termina en «Todo en orden».
 
 6. **El repaso.** Cada número del enunciado, de los mensajes y de «Qué está pasando» coincide con lo que da la solución, ejecutada de nuevo tras el último cambio. Repasa el estilo de abajo y la lista del pull request.
 
 7. **El commit.** El mensaje va en castellano: el título del problema, dos puntos y lo que muestra, con sus cifras clave (mira `git log`). Sin firma ni `Co-Authored-By`. El push y el pull request, solo si te los piden.
+
+## Dificultad y duración
+
+El nivel informa al estudiante antes de abrir el problema. Se fija con esta tabla:
+
+| Nivel | Etiqueta | Duración | Aparato conceptual y matemático | R que hay que leer y escribir |
+|---|---|---|---|---|
+| `1` | `Iniciación` | 15–25 min | Un mecanismo en un paso: proporciones, medias ponderadas, tablas de contingencia, aritmética de tasas o probabilidades simples. Sin aparato previo. | Vectores básicos, indexado lógico, aritmética directa o `prop.table()`. Código corto y lineal (unas 10–40 líneas). |
+| `2` | `Intermedio` | 25–35 min | Simulaciones dinámicas o de agentes en un nivel, probabilidad condicional o Bayes aplicado, regresión (`lm()`), índices o descomposición de varianza, muestreo y bootstrap. | Bucles con estado, matrices, `lapply`/`sapply`, distribuciones (`rbinom`, `rbeta`, `rnorm`) o ajustes estadísticos (unas 30–75 líneas). |
+| `3` | `Avanzado` | 40–45 min | Optimización numérica o estocástica (recocido simulado, programación cuadrática), inferencia bayesiana con MCMC (Metropolis), métodos econométricos o de alta dimensión (control sintético, LASSO), o modelos acoplados en dos niveles (micro a macro e inferencia inversa). | Algoritmos iterativos con convergencia, log-verosimilitudes, álgebra matricial, cuadrículas espaciales 2D o varias funciones auxiliares encadenadas (70 líneas o más, o lógica densa). |
+
+Reglas para decidir en casos fronterizos:
+
+- **Manda el criterio más alto** entre el aparato conceptual, el código que el alumno debe leer para entender el modelo y el código que debe escribir. Un hueco de una línea dentro de un recocido simulado sigue siendo `Avanzado`; una simulación larga con bucles vectorizados y `lapply` entra en `Intermedio` salvo que el código se simplifique.
+- **El número de huecos (`______`) no decide el nivel**: casi todos los problemas tienen uno o dos huecos en los tres niveles.
+- **La duración acompaña al nivel.** Si un problema de `Iniciación` pide más de 25 minutos o uno de `Intermedio` llega a 45, revisa el nivel.
 
 ## Estilo
 
